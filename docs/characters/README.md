@@ -6,7 +6,7 @@ The facilitator character is based on the male supervisor in the supplied refere
 
 ## Model sheet
 
-Expected asset: `selamat_steps_supervisor_character_sheet.png` (1448 × 1086). The generated sheet contains front, three-quarter, side and rear views; smiling, thinking and encouraging expressions; and question-card presentation and teaching poses. The PNG is pending manual upload to this directory.
+Uploaded reference asset: [Character modelling sheet](8137E376-D293-4E6C-94ED-E96F3F753443.png). The generated sheet contains front, three-quarter, side and rear views; smiling, thinking and encouraging expressions; and question-card presentation and teaching poses. The PNG is stored in this directory on `main`.
 
 ## Game role
 
